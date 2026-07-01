@@ -1,0 +1,115 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.quiz-container {
+  background: white;
+  max-width: 550px;
+  width: 100%;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.text-center { text-align: center; }
+
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  color: #718096;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.question-text {
+  font-size: 20px;
+  color: #1a202c;
+  line-height: 1.4;
+  margin-bottom: 25px;
+}
+
+.options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.option-btn {
+  padding: 14px 20px;
+  font-size: 16px;
+  text-align: left;
+  background: #f7fafc;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #2d3748;
+}
+
+.option-btn:hover:not(:disabled) {
+  background: #edf2f7;
+  border-color: #cbd5e0;
+}
+
+/* Các trạng thái màu sắc trắc nghiệm sau khi click */
+.option-btn.correct {
+  background-color: #c6f6d5;
+  border-color: #38a169;
+  color: #22543d;
+  font-weight: 600;
+}
+
+.option-btn.incorrect {
+  background-color: #fed7d7;
+  border-color: #e53e3e;
+  color: #742a2a;
+}
+
+.option-btn.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Các nút điều hướng hệ thống */
+.btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-next {
+  background-color: #3182ce;
+  color: white;
+}
+
+.btn-next:hover { background-color: #2b6cb0; }
+
+.btn-reset {
+  background-color: #4a5568;
+  color: white;
+  margin-top: 15px;
+}
+
+.btn-reset:hover { background-color: #2d3748; }
+
+.final-score {
+  font-size: 18px;
+  margin: 20px 0;
+}
+.final-score strong {
+  font-size: 24px;
+  color: #3182ce;
+}
